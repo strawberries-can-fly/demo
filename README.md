@@ -14,3 +14,13 @@ CI (just working from one branch):
 ```
 git add . ; git commit -m "message" ; git push
 ```
+
+
+
+and then after mering the v1 with master , or like when master changer , you checkout to master and then just pull for new changes , and the cycle repeats , you work on branch , you push , mergre request then you pull again then rework 
+
+
+``
+ git checkout master
+ git pull
+``
