@@ -1,6 +1,6 @@
 Setup commands used:
 
-```
+```powershell
 git init
 git add .
 git commit -m "Initial commit"
@@ -11,16 +11,13 @@ Note: You can replace `demo` with any repo name you want.
 
 CI (just working from one branch):
 
-```
+```powershell
 git add . ; git commit -m "message" ; git push
 ```
 
+After merging `v1` with `master`, or when `master` changes, check out `master` and pull the new changes. Then repeat the cycle: work on a branch, push, create a merge request, pull again, and continue working.
 
-
-and then after mering the v1 with master , or like when master changer , you checkout to master and then just pull for new changes , and the cycle repeats , you work on branch , you push , mergre request then you pull again then rework 
-
-
-``
- git checkout master
- git pull
-``
+```powershell
+git checkout master
+git pull
+```
