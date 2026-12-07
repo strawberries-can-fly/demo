@@ -1,5 +1,7 @@
-cmds used : 
+set up cmds used : 
 git init
 git add .
 git commit -m "Initial commit"
 gh repo create demo --public --source=. --remote=origin --push
+
+
