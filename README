@@ -1,6 +1,6 @@
 Setup commands used:
 
-```powershell
+```
 git init
 git add .
 git commit -m "Initial commit"
@@ -11,6 +11,6 @@ Note: You can replace `demo` with any repo name you want.
 
 CI (just working from one branch):
 
-```powershell
+```
 git add . ; git commit -m "message" ; git push
 ```
